@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="theme-color" content="#0b0e14" />
+  <title>TECH SQUID — Join Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Orbitron:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/theme.css" />
+  <link rel="stylesheet" href="./css/player.css" />
+</head>
+<body>
+  <div class="player-shell">
+    <header class="player-topbar">
+      <div class="squid-brand">
+        <div id="topbar-logo"></div>
+        <div>
+          <div class="brand-title">TECH SQUID</div>
+          <div style="font-size:0.68rem;color:#64748b;letter-spacing:0.12em;text-transform:uppercase;">Cyber Arena</div>
+        </div>
+      </div>
+      <div id="connection-pill" class="mode-pill">
+        <span class="pulse-dot yellow"></span>
+        <span>Connecting...</span>
+      </div>
+    </header>
+
+    <main id="player-app" class="player-main">
+      <div class="card entry-card">
+        <p style="color:#94a3b8;margin:20px 0;">Initializing arena...</p>
+      </div>
+    </main>
+
+    <footer class="admin-entry-link">
+      <span>Controlled live by Arena Host &bull; </span>
+      <a href="./admin.html">Admin sign in</a>
+    </footer>
+  </div>
+
+  <!-- Pause Overlay -->
+  <div id="pause-overlay" class="overlay-backdrop hidden">
+    <div class="overlay-card" style="text-align:center;border-color:rgba(245,158,11,0.55);box-shadow:0 24px 60px rgba(0,0,0,0.75),0 0 36px rgba(245,158,11,0.22);">
+      <div class="status-overlay-icon">⏸</div>
+      <h2 style="margin:0 0 8px;font-family:var(--font-display);letter-spacing:0.08em;color:#fbbf24;">GAME PAUSED</h2>
+      <p style="color:#94a3b8;margin:0;line-height:1.5;">
+        The Admin has temporarily paused this room. Your timer is frozen — wait for the Admin to resume.
+      </p>
+    </div>
+  </div>
+
+  <!-- Anti-Cheat Tab Switch Warning Overlay -->
+  <div id="cheat-overlay" class="overlay-backdrop hidden">
+    <div class="overlay-card" style="text-align:center;">
+      <div class="status-overlay-icon">⚠️</div>
+      <h2 style="margin:0 0 8px;color:#ff4d6d;">Tab Switch Detected!</h2>
+      <p id="cheat-overlay-msg" style="color:#cbd5e1;margin:0 0 20px;line-height:1.5;">
+        Please stay on the quiz tab during the live match. This alert has been reported to the Admin.
+      </p>
+      <button id="cheat-dismiss-btn" class="btn btn-gradient btn-block">Return to Quiz</button>
+    </div>
+  </div>
+
+  <script type="module" src="./js/player.js"></script>
+</body>
+</html>

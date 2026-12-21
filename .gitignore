@@ -1,0 +1,16 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies & Build Artifacts (if ever added)
+node_modules/
+dist/
+*.log
+
+# Local secrets (never commit real private credentials if separated)
+.env
+.env.local
+firebase-private.json

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TECH SQUID — Redirecting</title>
+  <script>
+    (function () {
+      var hash = window.location.hash || "";
+      var path = window.location.pathname || "";
+      if (path.indexOf("admin") !== -1 || hash.indexOf("#/admin") === 0) {
+        window.location.replace("./admin.html");
+      } else {
+        window.location.replace("./index.html" + hash);
+      }
+    })();
+  </script>
+</head>
+<body style="background:#0b0e14;color:#f1f5f9;font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;">
+  <div style="text-align:center;">
+    <h1 style="letter-spacing:2px;color:#00f5d4;">TECH SQUID</h1>
+    <p>Redirecting you to the arena...</p>
+    <p>
+      <a href="./index.html" style="color:#ff4d6d;margin-right:16px;">Player Join</a>
+      <a href="./admin.html" style="color:#00f5d4;">Admin Portal</a>
+    </p>
+  </div>
+</body>
+</html>
